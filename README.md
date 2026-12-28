@@ -38,3 +38,9 @@ Per project rules, AI assistance (OpenBot) was used to restructure code, add tes
 python -m unittest discover -s tests -v
 ```
 Expected: `Ran 76 tests ... OK`.
+
+## Demo Video
+
+Watch the full demonstration:
+
+[Demo Video on Google Drive](https://drive.google.com/file/d/1lWd9tz6F0SB8ewuw9SIXVkIsVxTQbuol/view?usp=sharing)
