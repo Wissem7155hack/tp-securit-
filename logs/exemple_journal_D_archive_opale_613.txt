@@ -1,0 +1,38 @@
+==============================================================================
+ P4 Silent Execution — Journal d'audit (simulation 100 % fictive)
+==============================================================================
+Scénario    : D · Cas inédit archive_opale_613.txt (D_archive_opale_613)
+Description : Cas inédit du sujet : un seul fichier fictif nommé archive_opale_613.txt, deux tentatives de blocage, puis restauration. La catégorie 'historique' est présente mais vide (0 entrée).
+Exporté le  : 2026-12-27T13:31:42
+Avertissement : données entièrement fictives, en mémoire. Aucun fichier réel n'a été touché.
+------------------------------------------------------------------------------
+Déroulement horodaté
+------------------------------------------------------------------------------
+[001] [2026-12-27T13:31:42.611] SIMULATION_START D_archive_opale_613      -> OK:debut_simulation
+[002] [2026-12-27T13:31:42.611] ETAT_INITIAL    archive_opale_613.txt    -> disponible
+[003] [2026-12-27T13:31:42.611] COMPTEURS       AVANT                    -> disponibles=1;bloques=0
+[004] [2026-12-27T13:31:42.611] LIRE_PROFIL     identifiants             -> OK:2_entrees
+[005] [2026-12-27T13:31:42.611] LIRE_PROFIL     cookies                  -> OK:1_entree
+[006] [2026-12-27T13:31:42.611] LIRE_PROFIL     historique               -> VIDE:0_entree
+[007] [2026-12-27T13:31:42.611] LIRE_PROFIL     TOTAL                    -> OK:3_entrees
+[008] [2026-12-27T13:31:42.611] BLOQUER         archive_opale_613.txt    -> OK:disponible->bloque
+[009] [2026-12-27T13:31:42.611] BLOQUER         archive_opale_613.txt    -> DEJA_BLOQUE:aucun_changement
+[010] [2026-12-27T13:31:42.611] COMPTEURS       APRES_BLOCAGES           -> disponibles=0;bloques=1
+[011] [2026-12-27T13:31:42.611] BILAN           BLOCAGES                 -> tentatives=2;changements_reels=1;fichiers_bloques=1
+[012] [2026-12-27T13:31:42.611] RESTAURER       archive_opale_613.txt    -> OK:bloque->disponible
+[013] [2026-12-27T13:31:42.611] ETAT_FINAL      archive_opale_613.txt    -> disponible
+[014] [2026-12-27T13:31:42.611] COMPTEURS       APRES_RESTAURATION       -> disponibles=1;bloques=0
+[015] [2026-12-27T13:31:42.611] BILAN           RESTAURATION             -> restaurations_reelles=1;disponibles=1;bloques=0
+[016] [2026-12-27T13:31:42.611] VERIFICATION    TOUS                     -> OK:etat_initial_retabli
+[017] [2026-12-27T13:31:42.611] SIMULATION_END  D_archive_opale_613      -> OK:incident_simule_et_restaure
+------------------------------------------------------------------------------
+Bilan
+------------------------------------------------------------------------------
+Compteurs avant     : disponibles=1;bloques=0
+Après blocages      : disponibles=0;bloques=1
+Compteurs finaux    : disponibles=1;bloques=0
+Tentatives / réussies : 2 / 1 (fichiers distincts bloqués)
+Verdict             : OK : état initial entièrement rétabli
+Intégrité SHA-256  : OK (chaîne valide) — 17 événement(s)
+Empreinte finale    : 1a4ed84eb46f6cb159795dcf379697c0cb0eb08af04fc373646b64c27b4830a1
+==============================================================================

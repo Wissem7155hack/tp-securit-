@@ -1,0 +1,28 @@
+{
+  "id": "A_complet",
+  "titre": "A · Profil complet",
+  "description": "Profil navigateur fictif complet (3 catégories, 10 entrées) et 3 fichiers fictifs. Sert de démonstration principale : lecture, double tentative de blocage, restauration.",
+  "profil": {
+    "identifiants": ["alice_fictif", "bob_fictif", "charlie_fictif"],
+    "cookies": ["cookie_alice_01", "cookie_bob_02", "cookie_charlie_03"],
+    "historique": ["site_cours.test", "site_bibliotheque.test", "site_forum.test", "site_notes.test"]
+  },
+  "fichiers": [
+    {
+      "id": "F01",
+      "description": "Notes de cours (fictif)",
+      "contenu": "notes_cours.txt · 128 lignes fictives"
+    },
+    {
+      "id": "F02",
+      "description": "Photos de vacances (fictif)",
+      "contenu": "souvenirs_ete.jpg · aperçu fictif"
+    },
+    {
+      "id": "archive_opale_613.txt",
+      "description": "Archive de démonstration (fictive)",
+      "contenu": "archive_opale_613.txt · exemple du sujet"
+    }
+  ],
+  "tentatives_par_fichier": 2
+}

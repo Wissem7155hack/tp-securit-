@@ -1,0 +1,22 @@
+{
+  "id": "B_categorie_absente",
+  "titre": "B · Catégorie absente",
+  "description": "Le profil fictif ne contient volontairement PAS la catégorie 'cookies'. La lecture doit afficher 0 entrée pour cette catégorie sans planter, puis le reste du scénario se déroule normalement.",
+  "profil": {
+    "identifiants": ["alice_fictif", "bob_fictif"],
+    "historique": ["site_cours.test", "site_notes.test"]
+  },
+  "fichiers": [
+    {
+      "id": "F01",
+      "description": "Notes de cours (fictif)",
+      "contenu": "notes_cours.txt · 64 lignes fictives"
+    },
+    {
+      "id": "F02",
+      "description": "Photos de vacances (fictif)",
+      "contenu": "souvenirs_ete.jpg · aperçu fictif"
+    }
+  ],
+  "tentatives_par_fichier": 2
+}

@@ -1,0 +1,48 @@
+==============================================================================
+ P4 Silent Execution — Journal d'audit (simulation 100 % fictive)
+==============================================================================
+Scénario    : A · Profil complet (A_complet)
+Description : Profil navigateur fictif complet (3 catégories, 10 entrées) et 3 fichiers fictifs. Sert de démonstration principale : lecture, double tentative de blocage, restauration.
+Exporté le  : 2026-12-27T13:31:42
+Avertissement : données entièrement fictives, en mémoire. Aucun fichier réel n'a été touché.
+------------------------------------------------------------------------------
+Déroulement horodaté
+------------------------------------------------------------------------------
+[001] [2026-12-27T13:31:42.604] SIMULATION_START A_complet                -> OK:debut_simulation
+[002] [2026-12-27T13:31:42.604] ETAT_INITIAL    F01                      -> disponible
+[003] [2026-12-27T13:31:42.604] ETAT_INITIAL    F02                      -> disponible
+[004] [2026-12-27T13:31:42.604] ETAT_INITIAL    archive_opale_613.txt    -> disponible
+[005] [2026-12-27T13:31:42.604] COMPTEURS       AVANT                    -> disponibles=3;bloques=0
+[006] [2026-12-27T13:31:42.604] LIRE_PROFIL     identifiants             -> OK:3_entrees
+[007] [2026-12-27T13:31:42.604] LIRE_PROFIL     cookies                  -> OK:3_entrees
+[008] [2026-12-27T13:31:42.604] LIRE_PROFIL     historique               -> OK:4_entrees
+[009] [2026-12-27T13:31:42.604] LIRE_PROFIL     TOTAL                    -> OK:10_entrees
+[010] [2026-12-27T13:31:42.604] BLOQUER         F01                      -> OK:disponible->bloque
+[011] [2026-12-27T13:31:42.604] BLOQUER         F01                      -> DEJA_BLOQUE:aucun_changement
+[012] [2026-12-27T13:31:42.604] BLOQUER         F02                      -> OK:disponible->bloque
+[013] [2026-12-27T13:31:42.604] BLOQUER         F02                      -> DEJA_BLOQUE:aucun_changement
+[014] [2026-12-27T13:31:42.604] BLOQUER         archive_opale_613.txt    -> OK:disponible->bloque
+[015] [2026-12-27T13:31:42.604] BLOQUER         archive_opale_613.txt    -> DEJA_BLOQUE:aucun_changement
+[016] [2026-12-27T13:31:42.604] COMPTEURS       APRES_BLOCAGES           -> disponibles=0;bloques=3
+[017] [2026-12-27T13:31:42.604] BILAN           BLOCAGES                 -> tentatives=6;changements_reels=3;fichiers_bloques=3
+[018] [2026-12-27T13:31:42.604] RESTAURER       F01                      -> OK:bloque->disponible
+[019] [2026-12-27T13:31:42.604] RESTAURER       F02                      -> OK:bloque->disponible
+[020] [2026-12-27T13:31:42.604] RESTAURER       archive_opale_613.txt    -> OK:bloque->disponible
+[021] [2026-12-27T13:31:42.604] ETAT_FINAL      F01                      -> disponible
+[022] [2026-12-27T13:31:42.604] ETAT_FINAL      F02                      -> disponible
+[023] [2026-12-27T13:31:42.604] ETAT_FINAL      archive_opale_613.txt    -> disponible
+[024] [2026-12-27T13:31:42.604] COMPTEURS       APRES_RESTAURATION       -> disponibles=3;bloques=0
+[025] [2026-12-27T13:31:42.604] BILAN           RESTAURATION             -> restaurations_reelles=3;disponibles=3;bloques=0
+[026] [2026-12-27T13:31:42.604] VERIFICATION    TOUS                     -> OK:etat_initial_retabli
+[027] [2026-12-27T13:31:42.604] SIMULATION_END  A_complet                -> OK:incident_simule_et_restaure
+------------------------------------------------------------------------------
+Bilan
+------------------------------------------------------------------------------
+Compteurs avant     : disponibles=3;bloques=0
+Après blocages      : disponibles=0;bloques=3
+Compteurs finaux    : disponibles=3;bloques=0
+Tentatives / réussies : 6 / 3 (fichiers distincts bloqués)
+Verdict             : OK : état initial entièrement rétabli
+Intégrité SHA-256  : OK (chaîne valide) — 27 événement(s)
+Empreinte finale    : fdcea0e9c1c2e71a8dc772920481d89fd749ab6478e53e8106c0a76ddbb0796c
+==============================================================================

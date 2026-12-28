@@ -1,0 +1,43 @@
+==============================================================================
+ P4 Silent Execution — Journal d'audit (simulation 100 % fictive)
+==============================================================================
+Scénario    : B · Catégorie absente (B_categorie_absente)
+Description : Le profil fictif ne contient volontairement PAS la catégorie 'cookies'. La lecture doit afficher 0 entrée pour cette catégorie sans planter, puis le reste du scénario se déroule normalement.
+Exporté le  : 2026-12-27T13:31:42
+Avertissement : données entièrement fictives, en mémoire. Aucun fichier réel n'a été touché.
+------------------------------------------------------------------------------
+Déroulement horodaté
+------------------------------------------------------------------------------
+[001] [2026-12-27T13:31:42.607] SIMULATION_START B_categorie_absente      -> OK:debut_simulation
+[002] [2026-12-27T13:31:42.607] ETAT_INITIAL    F01                      -> disponible
+[003] [2026-12-27T13:31:42.607] ETAT_INITIAL    F02                      -> disponible
+[004] [2026-12-27T13:31:42.607] COMPTEURS       AVANT                    -> disponibles=2;bloques=0
+[005] [2026-12-27T13:31:42.607] LIRE_PROFIL     identifiants             -> OK:2_entrees
+[006] [2026-12-27T13:31:42.607] LIRE_PROFIL     cookies                  -> ABSENTE:0_entree
+[007] [2026-12-27T13:31:42.607] LIRE_PROFIL     historique               -> OK:2_entrees
+[008] [2026-12-27T13:31:42.607] LIRE_PROFIL     TOTAL                    -> OK:4_entrees
+[009] [2026-12-27T13:31:42.607] BLOQUER         F01                      -> OK:disponible->bloque
+[010] [2026-12-27T13:31:42.607] BLOQUER         F01                      -> DEJA_BLOQUE:aucun_changement
+[011] [2026-12-27T13:31:42.607] BLOQUER         F02                      -> OK:disponible->bloque
+[012] [2026-12-27T13:31:42.607] BLOQUER         F02                      -> DEJA_BLOQUE:aucun_changement
+[013] [2026-12-27T13:31:42.607] COMPTEURS       APRES_BLOCAGES           -> disponibles=0;bloques=2
+[014] [2026-12-27T13:31:42.607] BILAN           BLOCAGES                 -> tentatives=4;changements_reels=2;fichiers_bloques=2
+[015] [2026-12-27T13:31:42.607] RESTAURER       F01                      -> OK:bloque->disponible
+[016] [2026-12-27T13:31:42.607] RESTAURER       F02                      -> OK:bloque->disponible
+[017] [2026-12-27T13:31:42.607] ETAT_FINAL      F01                      -> disponible
+[018] [2026-12-27T13:31:42.607] ETAT_FINAL      F02                      -> disponible
+[019] [2026-12-27T13:31:42.607] COMPTEURS       APRES_RESTAURATION       -> disponibles=2;bloques=0
+[020] [2026-12-27T13:31:42.607] BILAN           RESTAURATION             -> restaurations_reelles=2;disponibles=2;bloques=0
+[021] [2026-12-27T13:31:42.607] VERIFICATION    TOUS                     -> OK:etat_initial_retabli
+[022] [2026-12-27T13:31:42.607] SIMULATION_END  B_categorie_absente      -> OK:incident_simule_et_restaure
+------------------------------------------------------------------------------
+Bilan
+------------------------------------------------------------------------------
+Compteurs avant     : disponibles=2;bloques=0
+Après blocages      : disponibles=0;bloques=2
+Compteurs finaux    : disponibles=2;bloques=0
+Tentatives / réussies : 4 / 2 (fichiers distincts bloqués)
+Verdict             : OK : état initial entièrement rétabli
+Intégrité SHA-256  : OK (chaîne valide) — 22 événement(s)
+Empreinte finale    : 7aca6847236c8048846f4558b301293033559b6b5c46217efbd1f3b8d2423e44
+==============================================================================

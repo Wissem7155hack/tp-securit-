@@ -1,0 +1,205 @@
+{
+  "projet": "P4 Silent Execution — simulation fictive de rançongiciel",
+  "avertissement": "Données entièrement fictives et conservées en mémoire. Aucun fichier réel n'a été lu, chiffré ou modifié.",
+  "scenario": {
+    "id": "D_archive_opale_613",
+    "titre": "D · Cas inédit archive_opale_613.txt",
+    "description": "Cas inédit du sujet : un seul fichier fictif nommé archive_opale_613.txt, deux tentatives de blocage, puis restauration. La catégorie 'historique' est présente mais vide (0 entrée).",
+    "source": "scenario_D_archive_opale_613.json"
+  },
+  "exporte_le": "2026-12-27T13:31:42",
+  "integrite": {
+    "algorithme": "SHA-256",
+    "empreinte_finale": "1a4ed84eb46f6cb159795dcf379697c0cb0eb08af04fc373646b64c27b4830a1",
+    "chaine_verifiee": true,
+    "nb_evenements": 17
+  },
+  "compteurs_initiaux": {
+    "total_fichiers": 1,
+    "disponibles": 1,
+    "bloques": 0,
+    "tentatives_blocage": 0,
+    "changements_reels": 0,
+    "restaurations_reelles": 0
+  },
+  "compteurs_avant": {
+    "total_fichiers": 1,
+    "disponibles": 1,
+    "bloques": 0,
+    "tentatives_blocage": 0,
+    "changements_reels": 0,
+    "restaurations_reelles": 0
+  },
+  "compteurs_apres_blocages": {
+    "total_fichiers": 1,
+    "disponibles": 0,
+    "bloques": 1,
+    "tentatives_blocage": 2,
+    "changements_reels": 1,
+    "restaurations_reelles": 0
+  },
+  "compteurs_finaux": {
+    "total_fichiers": 1,
+    "disponibles": 1,
+    "bloques": 0,
+    "tentatives_blocage": 2,
+    "changements_reels": 1,
+    "restaurations_reelles": 1
+  },
+  "verdict": "OK : état initial entièrement rétabli",
+  "evenements": [
+    {
+      "seq": 1,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "SIMULATION_START",
+      "id": "D_archive_opale_613",
+      "resultat": "OK:debut_simulation",
+      "precedent": "GENESE",
+      "empreinte": "8d97108430f3070a3363e87bf423e03430525c983a9b8a0dde7347a9c14382fb"
+    },
+    {
+      "seq": 2,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "ETAT_INITIAL",
+      "id": "archive_opale_613.txt",
+      "resultat": "disponible",
+      "precedent": "8d97108430f3070a3363e87bf423e03430525c983a9b8a0dde7347a9c14382fb",
+      "empreinte": "e9baf47bcb92bcef072ac1e165730b2f725f724bc9fd8b51e0e92642ed219be7"
+    },
+    {
+      "seq": 3,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "COMPTEURS",
+      "id": "AVANT",
+      "resultat": "disponibles=1;bloques=0",
+      "precedent": "e9baf47bcb92bcef072ac1e165730b2f725f724bc9fd8b51e0e92642ed219be7",
+      "empreinte": "f4685bc236206bcefa3b8e2b9b0c4d6f37e8329888bd58ada0b0049ce38a3884"
+    },
+    {
+      "seq": 4,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "LIRE_PROFIL",
+      "id": "identifiants",
+      "resultat": "OK:2_entrees",
+      "precedent": "f4685bc236206bcefa3b8e2b9b0c4d6f37e8329888bd58ada0b0049ce38a3884",
+      "empreinte": "47ba656b842932e6e15d8f65ff4c6c08159d21d36446d6b5143ca56fea99eb0b"
+    },
+    {
+      "seq": 5,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "LIRE_PROFIL",
+      "id": "cookies",
+      "resultat": "OK:1_entree",
+      "precedent": "47ba656b842932e6e15d8f65ff4c6c08159d21d36446d6b5143ca56fea99eb0b",
+      "empreinte": "e48a8ad19f924d2f83cf4cad1ff39716510e62b47781fa9d10f586f327caf8a5"
+    },
+    {
+      "seq": 6,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "LIRE_PROFIL",
+      "id": "historique",
+      "resultat": "VIDE:0_entree",
+      "precedent": "e48a8ad19f924d2f83cf4cad1ff39716510e62b47781fa9d10f586f327caf8a5",
+      "empreinte": "a66b19676c9d0bdf4e6cc856f6587c225a0afb44d077dfe83c7a146f002044ac"
+    },
+    {
+      "seq": 7,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "LIRE_PROFIL",
+      "id": "TOTAL",
+      "resultat": "OK:3_entrees",
+      "precedent": "a66b19676c9d0bdf4e6cc856f6587c225a0afb44d077dfe83c7a146f002044ac",
+      "empreinte": "77262f23bf79860a972aff9ee83a604579fb82b08a465ee00ee2d011381551fa"
+    },
+    {
+      "seq": 8,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "BLOQUER",
+      "id": "archive_opale_613.txt",
+      "resultat": "OK:disponible->bloque",
+      "precedent": "77262f23bf79860a972aff9ee83a604579fb82b08a465ee00ee2d011381551fa",
+      "empreinte": "a1c2733bcf09136446f36a7d8ec7f96a81e8c7b439dcd4effbf683ef6e5cf280"
+    },
+    {
+      "seq": 9,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "BLOQUER",
+      "id": "archive_opale_613.txt",
+      "resultat": "DEJA_BLOQUE:aucun_changement",
+      "precedent": "a1c2733bcf09136446f36a7d8ec7f96a81e8c7b439dcd4effbf683ef6e5cf280",
+      "empreinte": "e9d1e36ace9a58fe2d6970de349f86607e17677845e32e451fd9fa2d8700f0f2"
+    },
+    {
+      "seq": 10,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "COMPTEURS",
+      "id": "APRES_BLOCAGES",
+      "resultat": "disponibles=0;bloques=1",
+      "precedent": "e9d1e36ace9a58fe2d6970de349f86607e17677845e32e451fd9fa2d8700f0f2",
+      "empreinte": "85cfbebc1bf202ba24c0d4e2fdf0b8382c575e17f1112d48cffe157cf533cdc4"
+    },
+    {
+      "seq": 11,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "BILAN",
+      "id": "BLOCAGES",
+      "resultat": "tentatives=2;changements_reels=1;fichiers_bloques=1",
+      "precedent": "85cfbebc1bf202ba24c0d4e2fdf0b8382c575e17f1112d48cffe157cf533cdc4",
+      "empreinte": "7cd0d3a41c5ae56c155bb078a655e732c22b8645f36bb2b8faecce3fd8752347"
+    },
+    {
+      "seq": 12,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "RESTAURER",
+      "id": "archive_opale_613.txt",
+      "resultat": "OK:bloque->disponible",
+      "precedent": "7cd0d3a41c5ae56c155bb078a655e732c22b8645f36bb2b8faecce3fd8752347",
+      "empreinte": "1b5494d4e68063a54633eaefc38a89f79398e1e20c544493eeb5aa088ffdc061"
+    },
+    {
+      "seq": 13,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "ETAT_FINAL",
+      "id": "archive_opale_613.txt",
+      "resultat": "disponible",
+      "precedent": "1b5494d4e68063a54633eaefc38a89f79398e1e20c544493eeb5aa088ffdc061",
+      "empreinte": "702bf41779f102a37a41c6817a4831bce1399a1413a090d7bcac3f140c323830"
+    },
+    {
+      "seq": 14,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "COMPTEURS",
+      "id": "APRES_RESTAURATION",
+      "resultat": "disponibles=1;bloques=0",
+      "precedent": "702bf41779f102a37a41c6817a4831bce1399a1413a090d7bcac3f140c323830",
+      "empreinte": "9b96c52280b4147e23960bd5be72c7f4d55a89a4e4e9bf0f8b23ce7862be38ce"
+    },
+    {
+      "seq": 15,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "BILAN",
+      "id": "RESTAURATION",
+      "resultat": "restaurations_reelles=1;disponibles=1;bloques=0",
+      "precedent": "9b96c52280b4147e23960bd5be72c7f4d55a89a4e4e9bf0f8b23ce7862be38ce",
+      "empreinte": "e5e817c451efaadc797f588a2dfa088a145caf6037c94419a776bb13b2856b3b"
+    },
+    {
+      "seq": 16,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "VERIFICATION",
+      "id": "TOUS",
+      "resultat": "OK:etat_initial_retabli",
+      "precedent": "e5e817c451efaadc797f588a2dfa088a145caf6037c94419a776bb13b2856b3b",
+      "empreinte": "008611bbaa34d7c7f932616eb0738488fac2bf20638fd86f33f5e65992435c28"
+    },
+    {
+      "seq": 17,
+      "heure": "2026-12-27T13:31:42.611",
+      "action": "SIMULATION_END",
+      "id": "D_archive_opale_613",
+      "resultat": "OK:incident_simule_et_restaure",
+      "precedent": "008611bbaa34d7c7f932616eb0738488fac2bf20638fd86f33f5e65992435c28",
+      "empreinte": "1a4ed84eb46f6cb159795dcf379697c0cb0eb08af04fc373646b64c27b4830a1"
+    }
+  ]
+}

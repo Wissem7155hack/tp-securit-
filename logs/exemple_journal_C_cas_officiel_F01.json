@@ -1,0 +1,205 @@
+{
+  "projet": "P4 Silent Execution — simulation fictive de rançongiciel",
+  "avertissement": "Données entièrement fictives et conservées en mémoire. Aucun fichier réel n'a été lu, chiffré ou modifié.",
+  "scenario": {
+    "id": "C_cas_officiel_F01",
+    "titre": "C · Cas officiel F01",
+    "description": "Cas de vérification du sujet : un seul fichier fictif F01, deux tentatives successives de blocage du même identifiant, puis une restauration. Le compteur doit rester à 1 fichier bloqué après les deux tentatives.",
+    "source": "scenario_C_cas_officiel_F01.json"
+  },
+  "exporte_le": "2026-12-27T13:31:42",
+  "integrite": {
+    "algorithme": "SHA-256",
+    "empreinte_finale": "f7a51c16d396babe161706effcd15f6b575f8e4f1636f37b052f04a9dbf6325e",
+    "chaine_verifiee": true,
+    "nb_evenements": 17
+  },
+  "compteurs_initiaux": {
+    "total_fichiers": 1,
+    "disponibles": 1,
+    "bloques": 0,
+    "tentatives_blocage": 0,
+    "changements_reels": 0,
+    "restaurations_reelles": 0
+  },
+  "compteurs_avant": {
+    "total_fichiers": 1,
+    "disponibles": 1,
+    "bloques": 0,
+    "tentatives_blocage": 0,
+    "changements_reels": 0,
+    "restaurations_reelles": 0
+  },
+  "compteurs_apres_blocages": {
+    "total_fichiers": 1,
+    "disponibles": 0,
+    "bloques": 1,
+    "tentatives_blocage": 2,
+    "changements_reels": 1,
+    "restaurations_reelles": 0
+  },
+  "compteurs_finaux": {
+    "total_fichiers": 1,
+    "disponibles": 1,
+    "bloques": 0,
+    "tentatives_blocage": 2,
+    "changements_reels": 1,
+    "restaurations_reelles": 1
+  },
+  "verdict": "OK : état initial entièrement rétabli",
+  "evenements": [
+    {
+      "seq": 1,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "SIMULATION_START",
+      "id": "C_cas_officiel_F01",
+      "resultat": "OK:debut_simulation",
+      "precedent": "GENESE",
+      "empreinte": "9102f8309b08c8f4c5797f22ed0488d9af123259a4b113f3970fc600dbc2b1ee"
+    },
+    {
+      "seq": 2,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "ETAT_INITIAL",
+      "id": "F01",
+      "resultat": "disponible",
+      "precedent": "9102f8309b08c8f4c5797f22ed0488d9af123259a4b113f3970fc600dbc2b1ee",
+      "empreinte": "d2ab741203fa753226261c141498866d3fd4690b1570d77f84b968973ef885e7"
+    },
+    {
+      "seq": 3,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "COMPTEURS",
+      "id": "AVANT",
+      "resultat": "disponibles=1;bloques=0",
+      "precedent": "d2ab741203fa753226261c141498866d3fd4690b1570d77f84b968973ef885e7",
+      "empreinte": "e71fe6e80f3bf794e7f644173321d9e5a1d6e9337f650d52916b43573ef65710"
+    },
+    {
+      "seq": 4,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "LIRE_PROFIL",
+      "id": "identifiants",
+      "resultat": "OK:1_entree",
+      "precedent": "e71fe6e80f3bf794e7f644173321d9e5a1d6e9337f650d52916b43573ef65710",
+      "empreinte": "af77bc3a810ff0c8bf0414cdddb23ddc35f8611d653c00e2f2d5ef85dc512ccf"
+    },
+    {
+      "seq": 5,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "LIRE_PROFIL",
+      "id": "cookies",
+      "resultat": "OK:1_entree",
+      "precedent": "af77bc3a810ff0c8bf0414cdddb23ddc35f8611d653c00e2f2d5ef85dc512ccf",
+      "empreinte": "09af89637289e83b8c8600afa4477bfd8740f861160ba8fb6666e44e96243c36"
+    },
+    {
+      "seq": 6,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "LIRE_PROFIL",
+      "id": "historique",
+      "resultat": "OK:1_entree",
+      "precedent": "09af89637289e83b8c8600afa4477bfd8740f861160ba8fb6666e44e96243c36",
+      "empreinte": "327650fc4f64b633ca3294e3fb464784a687bd87fa063048665efb6abc78570f"
+    },
+    {
+      "seq": 7,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "LIRE_PROFIL",
+      "id": "TOTAL",
+      "resultat": "OK:3_entrees",
+      "precedent": "327650fc4f64b633ca3294e3fb464784a687bd87fa063048665efb6abc78570f",
+      "empreinte": "1dac948c0415482ca93a37b2262644130be824b2c27461a12f00f98fa454746c"
+    },
+    {
+      "seq": 8,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "BLOQUER",
+      "id": "F01",
+      "resultat": "OK:disponible->bloque",
+      "precedent": "1dac948c0415482ca93a37b2262644130be824b2c27461a12f00f98fa454746c",
+      "empreinte": "127d92787e7843f494594b92800d55a6eccad1101d616601cea57a2100711ee2"
+    },
+    {
+      "seq": 9,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "BLOQUER",
+      "id": "F01",
+      "resultat": "DEJA_BLOQUE:aucun_changement",
+      "precedent": "127d92787e7843f494594b92800d55a6eccad1101d616601cea57a2100711ee2",
+      "empreinte": "5d4054920e00fa965540975ba5f3c500a60faa8da6b5416a925de2453e6aaaf9"
+    },
+    {
+      "seq": 10,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "COMPTEURS",
+      "id": "APRES_BLOCAGES",
+      "resultat": "disponibles=0;bloques=1",
+      "precedent": "5d4054920e00fa965540975ba5f3c500a60faa8da6b5416a925de2453e6aaaf9",
+      "empreinte": "64f2b64004b082613a200dec7284bb0a98925a52da8e389c2605176a280116d5"
+    },
+    {
+      "seq": 11,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "BILAN",
+      "id": "BLOCAGES",
+      "resultat": "tentatives=2;changements_reels=1;fichiers_bloques=1",
+      "precedent": "64f2b64004b082613a200dec7284bb0a98925a52da8e389c2605176a280116d5",
+      "empreinte": "4267a8a9fb18bbf058c0579cd73a0c483f7349b82aaa9c8da721263f840f836b"
+    },
+    {
+      "seq": 12,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "RESTAURER",
+      "id": "F01",
+      "resultat": "OK:bloque->disponible",
+      "precedent": "4267a8a9fb18bbf058c0579cd73a0c483f7349b82aaa9c8da721263f840f836b",
+      "empreinte": "6001f832d3df3525ee836b3cdab1b16685374c9535e3d65d8e56aa900d8b6f43"
+    },
+    {
+      "seq": 13,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "ETAT_FINAL",
+      "id": "F01",
+      "resultat": "disponible",
+      "precedent": "6001f832d3df3525ee836b3cdab1b16685374c9535e3d65d8e56aa900d8b6f43",
+      "empreinte": "87c2807c520cf07c3715a705fa5d3fbd538f321f50d21ab27bea726710acd5f9"
+    },
+    {
+      "seq": 14,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "COMPTEURS",
+      "id": "APRES_RESTAURATION",
+      "resultat": "disponibles=1;bloques=0",
+      "precedent": "87c2807c520cf07c3715a705fa5d3fbd538f321f50d21ab27bea726710acd5f9",
+      "empreinte": "9a390ee38222f0248771983756e8473038cd77d7c0f89d31efad969ac20276ff"
+    },
+    {
+      "seq": 15,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "BILAN",
+      "id": "RESTAURATION",
+      "resultat": "restaurations_reelles=1;disponibles=1;bloques=0",
+      "precedent": "9a390ee38222f0248771983756e8473038cd77d7c0f89d31efad969ac20276ff",
+      "empreinte": "78e99a2256615bdb9e7196c1d58ced5f7a3e6e7de81069cb7845cc7ee5259282"
+    },
+    {
+      "seq": 16,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "VERIFICATION",
+      "id": "TOUS",
+      "resultat": "OK:etat_initial_retabli",
+      "precedent": "78e99a2256615bdb9e7196c1d58ced5f7a3e6e7de81069cb7845cc7ee5259282",
+      "empreinte": "3d8b937038051989b5178592bfd14ac46ff6b19e0cc812799ac3ca92faebd719"
+    },
+    {
+      "seq": 17,
+      "heure": "2026-12-27T13:31:42.609",
+      "action": "SIMULATION_END",
+      "id": "C_cas_officiel_F01",
+      "resultat": "OK:incident_simule_et_restaure",
+      "precedent": "3d8b937038051989b5178592bfd14ac46ff6b19e0cc812799ac3ca92faebd719",
+      "empreinte": "f7a51c16d396babe161706effcd15f6b575f8e4f1636f37b052f04a9dbf6325e"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "C_cas_officiel_F01",
+  "titre": "C · Cas officiel F01",
+  "description": "Cas de vérification du sujet : un seul fichier fictif F01, deux tentatives successives de blocage du même identifiant, puis une restauration. Le compteur doit rester à 1 fichier bloqué après les deux tentatives.",
+  "profil": {
+    "identifiants": ["alice_fictif"],
+    "cookies": ["cookie_alice_01"],
+    "historique": ["site_cours.test"]
+  },
+  "fichiers": [
+    {
+      "id": "F01",
+      "description": "Fichier fictif unique du cas officiel",
+      "contenu": "F01 · contenu fictif de démonstration"
+    }
+  ],
+  "tentatives_par_fichier": 2
+}

@@ -1,0 +1,18 @@
+{
+  "id": "D_archive_opale_613",
+  "titre": "D · Cas inédit archive_opale_613.txt",
+  "description": "Cas inédit du sujet : un seul fichier fictif nommé archive_opale_613.txt, deux tentatives de blocage, puis restauration. La catégorie 'historique' est présente mais vide (0 entrée).",
+  "profil": {
+    "identifiants": ["alice_fictif", "bob_fictif"],
+    "cookies": ["cookie_alice_01"],
+    "historique": []
+  },
+  "fichiers": [
+    {
+      "id": "archive_opale_613.txt",
+      "description": "Archive fictive citée par le sujet",
+      "contenu": "archive_opale_613.txt · archive fictive"
+    }
+  ],
+  "tentatives_par_fichier": 2
+}

@@ -1,0 +1,2 @@
+# Aucune dépendance externe : le projet utilise uniquement la bibliothèque standard Python.
+# Tkinter est fourni avec Python officiel sous Windows (et python3-tk sous Linux).

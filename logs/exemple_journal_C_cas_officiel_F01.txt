@@ -1,0 +1,38 @@
+==============================================================================
+ P4 Silent Execution — Journal d'audit (simulation 100 % fictive)
+==============================================================================
+Scénario    : C · Cas officiel F01 (C_cas_officiel_F01)
+Description : Cas de vérification du sujet : un seul fichier fictif F01, deux tentatives successives de blocage du même identifiant, puis une restauration. Le compteur doit rester à 1 fichier bloqué après les deux tentatives.
+Exporté le  : 2026-12-27T13:31:42
+Avertissement : données entièrement fictives, en mémoire. Aucun fichier réel n'a été touché.
+------------------------------------------------------------------------------
+Déroulement horodaté
+------------------------------------------------------------------------------
+[001] [2026-12-27T13:31:42.609] SIMULATION_START C_cas_officiel_F01       -> OK:debut_simulation
+[002] [2026-12-27T13:31:42.609] ETAT_INITIAL    F01                      -> disponible
+[003] [2026-12-27T13:31:42.609] COMPTEURS       AVANT                    -> disponibles=1;bloques=0
+[004] [2026-12-27T13:31:42.609] LIRE_PROFIL     identifiants             -> OK:1_entree
+[005] [2026-12-27T13:31:42.609] LIRE_PROFIL     cookies                  -> OK:1_entree
+[006] [2026-12-27T13:31:42.609] LIRE_PROFIL     historique               -> OK:1_entree
+[007] [2026-12-27T13:31:42.609] LIRE_PROFIL     TOTAL                    -> OK:3_entrees
+[008] [2026-12-27T13:31:42.609] BLOQUER         F01                      -> OK:disponible->bloque
+[009] [2026-12-27T13:31:42.609] BLOQUER         F01                      -> DEJA_BLOQUE:aucun_changement
+[010] [2026-12-27T13:31:42.609] COMPTEURS       APRES_BLOCAGES           -> disponibles=0;bloques=1
+[011] [2026-12-27T13:31:42.609] BILAN           BLOCAGES                 -> tentatives=2;changements_reels=1;fichiers_bloques=1
+[012] [2026-12-27T13:31:42.609] RESTAURER       F01                      -> OK:bloque->disponible
+[013] [2026-12-27T13:31:42.609] ETAT_FINAL      F01                      -> disponible
+[014] [2026-12-27T13:31:42.609] COMPTEURS       APRES_RESTAURATION       -> disponibles=1;bloques=0
+[015] [2026-12-27T13:31:42.609] BILAN           RESTAURATION             -> restaurations_reelles=1;disponibles=1;bloques=0
+[016] [2026-12-27T13:31:42.609] VERIFICATION    TOUS                     -> OK:etat_initial_retabli
+[017] [2026-12-27T13:31:42.609] SIMULATION_END  C_cas_officiel_F01       -> OK:incident_simule_et_restaure
+------------------------------------------------------------------------------
+Bilan
+------------------------------------------------------------------------------
+Compteurs avant     : disponibles=1;bloques=0
+Après blocages      : disponibles=0;bloques=1
+Compteurs finaux    : disponibles=1;bloques=0
+Tentatives / réussies : 2 / 1 (fichiers distincts bloqués)
+Verdict             : OK : état initial entièrement rétabli
+Intégrité SHA-256  : OK (chaîne valide) — 17 événement(s)
+Empreinte finale    : f7a51c16d396babe161706effcd15f6b575f8e4f1636f37b052f04a9dbf6325e
+==============================================================================
